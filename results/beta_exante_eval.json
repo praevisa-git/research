@@ -1,0 +1,195 @@
+{
+ "split": "2026-03-01",
+ "test_votes_with_author_data": 2667,
+ "author_weights": {
+  "committee_tabled": 2.62,
+  "members_tabled": -0.3,
+  "original_text": -0.63,
+  "tabler_seat_share": 1.05,
+  "expected_for_share": 7.96,
+  "author_unknown": -0.78
+ },
+ "all test votes": {
+  "n": 2805,
+  "adopted_share": 0.429,
+  "always adopted": {
+   "log_loss": 2.017,
+   "brier": 0.5381,
+   "accuracy": 0.429
+  },
+  "base rate": {
+   "log_loss": 0.6837,
+   "brier": 0.2453,
+   "accuracy": 0.571
+  },
+  "vote kind only": {
+   "log_loss": 0.3793,
+   "brier": 0.1119,
+   "accuracy": 0.869
+  },
+  "ex-ante, no authors": {
+   "log_loss": 0.3634,
+   "brier": 0.1057,
+   "accuracy": 0.873
+  },
+  "ex-ante + tabling group": {
+   "log_loss": 0.2738,
+   "brier": 0.0765,
+   "accuracy": 0.907
+  }
+ },
+ "contested test votes": {
+  "n": 1673,
+  "adopted_share": 0.501,
+  "always adopted": {
+   "log_loss": 1.7633,
+   "brier": 0.4695,
+   "accuracy": 0.501
+  },
+  "base rate": {
+   "log_loss": 0.6988,
+   "brier": 0.2528,
+   "accuracy": 0.499
+  },
+  "vote kind only": {
+   "log_loss": 0.4285,
+   "brier": 0.1328,
+   "accuracy": 0.836
+  },
+  "ex-ante, no authors": {
+   "log_loss": 0.4293,
+   "brier": 0.1296,
+   "accuracy": 0.839
+  },
+  "ex-ante + tabling group": {
+   "log_loss": 0.3449,
+   "brier": 0.1014,
+   "accuracy": 0.872
+  }
+ },
+ "contested amendments": {
+  "n": 973,
+  "adopted_share": 0.22,
+  "always adopted": {
+   "log_loss": 2.742,
+   "brier": 0.7342,
+   "accuracy": 0.22
+  },
+  "base rate": {
+   "log_loss": 0.6404,
+   "brier": 0.2237,
+   "accuracy": 0.78
+  },
+  "vote kind only": {
+   "log_loss": 0.5309,
+   "brier": 0.1729,
+   "accuracy": 0.78
+  },
+  "ex-ante, no authors": {
+   "log_loss": 0.4882,
+   "brier": 0.1518,
+   "accuracy": 0.806
+  },
+  "ex-ante + tabling group": {
+   "log_loss": 0.3734,
+   "brier": 0.1116,
+   "accuracy": 0.855
+  }
+ },
+ "contested text parts": {
+  "n": 447,
+  "adopted_share": 0.94,
+  "always adopted": {
+   "log_loss": 0.2404,
+   "brier": 0.0577,
+   "accuracy": 0.94
+  },
+  "base rate": {
+   "log_loss": 0.7897,
+   "brier": 0.2981,
+   "accuracy": 0.06
+  },
+  "vote kind only": {
+   "log_loss": 0.2337,
+   "brier": 0.0576,
+   "accuracy": 0.94
+  },
+  "ex-ante, no authors": {
+   "log_loss": 0.317,
+   "brier": 0.0876,
+   "accuracy": 0.902
+  },
+  "ex-ante + tabling group": {
+   "log_loss": 0.313,
+   "brier": 0.0891,
+   "accuracy": 0.897
+  }
+ },
+ "contested final votes": {
+  "n": 217,
+  "adopted_share": 0.894,
+  "always adopted": {
+   "log_loss": 0.3989,
+   "brier": 0.1005,
+   "accuracy": 0.894
+  },
+  "base rate": {
+   "log_loss": 0.7803,
+   "brier": 0.2934,
+   "accuracy": 0.106
+  },
+  "vote kind only": {
+   "log_loss": 0.3383,
+   "brier": 0.0948,
+   "accuracy": 0.894
+  },
+  "ex-ante, no authors": {
+   "log_loss": 0.3577,
+   "brier": 0.0991,
+   "accuracy": 0.889
+  },
+  "ex-ante + tabling group": {
+   "log_loss": 0.244,
+   "brier": 0.065,
+   "accuracy": 0.922
+  }
+ },
+ "calibration_contested": [
+  {
+   "b": "(-0.001, 0.1]",
+   "n": 497,
+   "mean_p": 0.054,
+   "freq": 0.056
+  },
+  {
+   "b": "(0.1, 0.3]",
+   "n": 292,
+   "mean_p": 0.182,
+   "freq": 0.253
+  },
+  {
+   "b": "(0.3, 0.5]",
+   "n": 103,
+   "mean_p": 0.363,
+   "freq": 0.33
+  },
+  {
+   "b": "(0.5, 0.7]",
+   "n": 128,
+   "mean_p": 0.619,
+   "freq": 0.711
+  },
+  {
+   "b": "(0.7, 0.9]",
+   "n": 232,
+   "mean_p": 0.829,
+   "freq": 0.922
+  },
+  {
+   "b": "(0.9, 1.0]",
+   "n": 421,
+   "mean_p": 0.954,
+   "freq": 0.945
+  }
+ ]
+}

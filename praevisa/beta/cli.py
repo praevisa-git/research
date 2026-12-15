@@ -4,6 +4,7 @@
   python -m praevisa.beta.cli swing --committees ITRE IMCO INTA [--members ids.csv] --out swing.csv
   python -m praevisa.beta.cli dossier --procedure "2026/0068(COD)" [--positions pos.csv] --out d.csv
   python -m praevisa.beta.cli forecast --stances stances.json --committees ITRE [--majority ...]
+  python -m praevisa.beta.cli predict --votes voting_list.csv   # ex-ante, no analyst input
   python -m praevisa.beta.cli score --forecasts calls.json
   python -m praevisa.beta.cli validate                    # swing + outcome out-of-sample tests
   python -m praevisa.beta.cli grade-llm --repo ../Octobre2026-Predictions
@@ -42,6 +43,9 @@ def main(argv=None):
     f.add_argument("--pivots", action="store_true")
     sc = sub.add_parser("score")
     sc.add_argument("--forecasts", required=True)
+    pr = sub.add_parser("predict")
+    pr.add_argument("--votes", required=True, help="voting-list CSV (see exante.predict_upcoming)")
+    pr.add_argument("--out")
     sub.add_parser("validate")
     g = sub.add_parser("grade-llm")
     g.add_argument("--repo", required=True)
@@ -69,6 +73,9 @@ def main(argv=None):
             print(outcome.pivots(st, t, a.majority).round(3).to_string(index=False))
     elif a.cmd == "score":
         print(json.dumps(scorecard.score(a.forecasts), indent=1, default=str))
+    elif a.cmd == "predict":
+        from . import exante
+        _emit(exante.predict_upcoming(a.votes), a.out)
     elif a.cmd == "validate":
         print(json.dumps(swing.validate(), indent=1))
         o = outcome.backtest()
