@@ -1,0 +1,20 @@
+vote,title,status,htv_vote_id,n_meps,outcome_correct,acc_model,acc_all_for,acc_group_line_oracle
+MTG-PL-2026-09-15-OJ-ITM-V-38,Implementation into Union law of measures adopted by regiona,graded,195833.0,669.0,True,0.815,0.836,0.9
+MTG-PL-2026-09-15-OJ-ITM-V-42,General Fisheries Commission for the Mediterranean (GFCM): f,graded,195835.0,670.0,True,0.721,0.866,0.901
+MTG-PL-2026-09-15-OJ-ITM-V-51,"Market stability reserve for the buildings, road transport a",graded,196227.0,666.0,True,0.671,0.701,0.844
+MTG-PL-2026-09-15-OJ-ITM-V-62,An EU health workforce crisis plan: sustainability of health,unmatched,,,,,,
+MTG-PL-2026-09-16-OJ-ITM-V-19,Nuclear decommissioning assistance programme of the Ignalina,graded,195830.0,667.0,True,0.841,0.937,0.919
+MTG-PL-2026-09-16-OJ-ITM-V-20,Instrument for Nuclear Safety Cooperation 2028-2034,graded,195831.0,669.0,True,0.712,0.897,0.867
+MTG-PL-2026-09-16-OJ-ITM-V-35,"Gender inequalities in health, specifically as regards gende",graded,196156.0,637.0,True,0.785,0.612,0.763
+MTG-PL-2026-10-06-OJ-ITM-V-18,The EU’s approach to corporate tax policy in a changing inte,graded,197600.0,593.0,True,0.781,0.614,0.863
+MTG-PL-2026-10-06-OJ-ITM-V-20,Simplification of certain requirements for spatial informati,graded,197467.0,656.0,True,0.822,0.784,0.892
+MTG-PL-2026-10-06-OJ-ITM-V-39,Economic and budgetary surveillance of Member States in the ,graded,197352.0,655.0,True,0.85,0.698,0.849
+MTG-PL-2026-10-06-OJ-ITM-V-40,Alignment with the EU economic governance framework and furt,graded,197356.0,658.0,True,0.836,0.684,0.837
+MTG-PL-2026-10-06-OJ-ITM-V-44,Programme for agile and rapid defence innovation (AGILE),graded,197360.0,651.0,True,0.863,0.823,0.894
+MTG-PL-2026-10-06-OJ-ITM-V-47,Protection of workers from the risks related to exposure to ,graded,197460.0,650.0,True,0.737,0.765,0.845
+MTG-PL-2026-10-07-OJ-ITM-V-45,CO2 emission class of heavy-duty vehicles with trailers,graded,197486.0,333.0,True,0.805,0.715,0.856
+MTG-PL-2026-10-07-OJ-ITM-V-48,Recommendation on EU-China political relations,graded,197457.0,649.0,True,0.764,0.7,0.78
+MTG-PL-2026-10-07-OJ-ITM-V-50,Mobilisation of the European Globalisation Adjustment Fund f,graded,197464.0,669.0,True,0.852,0.907,0.903
+MTG-PL-2026-10-07-OJ-ITM-V-51,Mobilisation of the European Globalisation Adjustment Fund f,graded,197501.0,666.0,True,0.848,0.901,0.905
+MTG-PL-2026-10-07-OJ-ITM-V-52,Mobilisation of the European Globalisation Adjustment Fund f,graded,197497.0,667.0,True,0.846,0.906,0.897
+MTG-PL-2026-10-07-OJ-ITM-V-55,Empowering France to accede to the Inter-American Convention,graded,197470.0,663.0,True,0.985,0.991,0.958

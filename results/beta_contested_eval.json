@@ -1,0 +1,131 @@
+{
+ "split": "2026-03-01",
+ "contested_test_votes": 1673,
+ "contested_share_of_all_test_votes": 0.596,
+ "mep_pairs": 1004126,
+ "weights_swing+ideal": [
+  0.488,
+  1.038,
+  0.571,
+  0.848,
+  0.066,
+  1.927
+ ],
+ "mep_level_oracle_lines": {
+  "base rate (always-For, probabilistic)": {
+   "log_loss": 0.8962,
+   "accuracy": 0.4772
+  },
+  "group line": {
+   "log_loss": 0.3916,
+   "accuracy": 0.8942
+  },
+  "swing": {
+   "log_loss": 0.3802,
+   "accuracy": 0.8941
+  },
+  "swing+ideal": {
+   "log_loss": 0.3775,
+   "accuracy": 0.8904
+  }
+ },
+ "committee_subset_votes": 28,
+ "mep_level_committee_lines": {
+  "base rate (always-For, probabilistic)": {
+   "log_loss": 0.9045,
+   "accuracy": 0.6651
+  },
+  "group line": {
+   "log_loss": 0.7764,
+   "accuracy": 0.7543
+  },
+  "swing": {
+   "log_loss": 0.8379,
+   "accuracy": 0.7541
+  },
+  "swing+ideal": {
+   "log_loss": 0.848,
+   "accuracy": 0.7507
+  }
+ },
+ "mep_level_same_votes_oracle_lines": {
+  "base rate (always-For, probabilistic)": {
+   "log_loss": 0.9045,
+   "accuracy": 0.6651
+  },
+  "group line": {
+   "log_loss": 0.442,
+   "accuracy": 0.8802
+  },
+  "swing": {
+   "log_loss": 0.4474,
+   "accuracy": 0.8799
+  },
+  "swing+ideal": {
+   "log_loss": 0.4467,
+   "accuracy": 0.8754
+  }
+ },
+ "vote_level_oracle_lines": {
+  "n": 1673,
+  "adopted_share": 0.501,
+  "base rate": {
+   "log_loss": 0.6931,
+   "brier": 0.25,
+   "accuracy": 0.499
+  },
+  "always adopted": {
+   "log_loss": 1.7633,
+   "brier": 0.4695,
+   "accuracy": 0.501
+  },
+  "seat count": {
+   "log_loss": 0.2154,
+   "brier": 0.0509,
+   "accuracy": 0.947
+  },
+  "sim swing": {
+   "log_loss": 0.1379,
+   "brier": 0.037,
+   "accuracy": 0.953
+  },
+  "sim swing+ideal": {
+   "log_loss": 0.1218,
+   "brier": 0.0318,
+   "accuracy": 0.956
+  }
+ },
+ "vote_level_committee_subset": {
+  "n": 28,
+  "base rate": {
+   "log_loss": 0.6934,
+   "brier": 0.2501,
+   "accuracy": 0.179
+  },
+  "always adopted": {
+   "log_loss": 0.6512,
+   "brier": 0.1688,
+   "accuracy": 0.821
+  },
+  "seat count": {
+   "log_loss": 0.2788,
+   "brier": 0.068,
+   "accuracy": 0.929
+  },
+  "sim swing": {
+   "log_loss": 0.134,
+   "brier": 0.0376,
+   "accuracy": 0.964
+  },
+  "sim swing+ideal": {
+   "log_loss": 0.1449,
+   "brier": 0.0433,
+   "accuracy": 0.929
+  },
+  "sim committee lines": {
+   "log_loss": 0.4115,
+   "brier": 0.103,
+   "accuracy": 0.893
+  }
+ }
+}

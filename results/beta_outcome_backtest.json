@@ -1,0 +1,67 @@
+{
+ "split_date": "2026-03-01",
+ "n_votes": 572,
+ "n_close": 172,
+ "all": {
+  "n": 572,
+  "brier_sim": 0.0745,
+  "brier_seatcount": 0.1066,
+  "brier_base_rate": 0.2485,
+  "acc_sim": 0.904,
+  "acc_seatcount": 0.893
+ },
+ "close (<10% margin)": {
+  "n": 172,
+  "brier_sim": 0.2225,
+  "brier_seatcount": 0.3198,
+  "brier_base_rate": 0.2515,
+  "acc_sim": 0.709,
+  "acc_seatcount": 0.68
+ },
+ "non-close": {
+  "n": 400,
+  "brier_sim": 0.0109,
+  "brier_seatcount": 0.015,
+  "brier_base_rate": 0.2472,
+  "acc_sim": 0.988,
+  "acc_seatcount": 0.985
+ },
+ "calibration": [
+  {
+   "p": "(-0.001, 0.1]",
+   "n": 247,
+   "mean_p": 0.033,
+   "freq": 0.028
+  },
+  {
+   "p": "(0.1, 0.3]",
+   "n": 45,
+   "mean_p": 0.155,
+   "freq": 0.333
+  },
+  {
+   "p": "(0.3, 0.5]",
+   "n": 27,
+   "mean_p": 0.335,
+   "freq": 0.407
+  },
+  {
+   "p": "(0.5, 0.7]",
+   "n": 18,
+   "mean_p": 0.646,
+   "freq": 0.667
+  },
+  {
+   "p": "(0.7, 0.9]",
+   "n": 35,
+   "mean_p": 0.848,
+   "freq": 0.829
+  },
+  {
+   "p": "(0.9, 1.0]",
+   "n": 200,
+   "mean_p": 0.965,
+   "freq": 0.95
+  }
+ ]
+}

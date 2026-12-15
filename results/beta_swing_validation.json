@@ -1,0 +1,30 @@
+{
+ "split_date": "2026-03-01",
+ "train_votes": 3880,
+ "test_votes": 2805,
+ "test_pairs": 1683376,
+ "test_defection_rate": 0.07804911083441846,
+ "weights": [
+  -0.202,
+  0.969,
+  1.012,
+  0.894,
+  -0.046
+ ],
+ "pooled_auc": {
+  "group rate only": 0.627,
+  "MEP overall rate": 0.699,
+  "full swing score": 0.715
+ },
+ "within_vote_auc": {
+  "group rate only": 0.623,
+  "MEP overall rate": 0.724,
+  "full swing score": 0.729
+ },
+ "top10pct_capture": {
+  "group rate only": 0.164,
+  "MEP overall rate": 0.306,
+  "full swing score": 0.306
+ },
+ "n_votes_within": 2748
+}
